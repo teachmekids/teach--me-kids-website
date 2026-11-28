@@ -1,0 +1,10 @@
+{
+  "name": "روضة علّمني Kids",
+  "short_name": "علّمني Kids",
+  "lang": "ar",
+  "dir": "rtl",
+  "display": "standalone",
+  "start_url": "/",
+  "background_color": "#ffffff",
+  "theme_color": "#17366b"
+}
